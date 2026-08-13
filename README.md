@@ -37,7 +37,7 @@ On macOS:
 ```bash
 brew install ffmpeg
 
-git clone https://github.com/YOUR-USERNAME/ear-first.git
+git clone https://github.com/sixuanwang0925-lab/ear-first.git
 cd ear-first
 
 python3 -m venv .venv
